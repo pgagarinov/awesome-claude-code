@@ -114,6 +114,7 @@ claude
 
 - [grep.app](https://grep.app/) — Code search engine across a million GitHub repositories — find implementations, examples, and patterns across open source
 - [git-delta](https://github.com/dandavison/delta) — Syntax-highlighting pager for git diffs (pre-installed in the [devcontainer example](examples/06-pixi-devcontainer))
+- [NotFair](https://notfair.co) - Google Ads MCP server. Connect Claude and AI agents to a Google Ads account: diagnose campaign performance, recommend optimizations, and execute approved changes via the Google Ads API. Source: github.com/nowork-studio/toprank. Free tier available.
 
 ### Articles & Guides
 
