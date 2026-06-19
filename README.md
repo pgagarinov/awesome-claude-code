@@ -115,6 +115,10 @@ claude
 - [grep.app](https://grep.app/) — Code search engine across a million GitHub repositories — find implementations, examples, and patterns across open source
 - [git-delta](https://github.com/dandavison/delta) — Syntax-highlighting pager for git diffs (pre-installed in the [devcontainer example](examples/06-pixi-devcontainer))
 
+### Plugins & Skills
+
+- [NotFair](https://github.com/nowork-studio/NotFair) — Open-source Claude Code plugin (~2.9k stars) providing agent skills for [SEO](https://github.com/nowork-studio/NotFair/tree/main/seo), [Google Ads](https://github.com/nowork-studio/NotFair/tree/main/google-ads), and [Meta Ads](https://github.com/nowork-studio/NotFair/tree/main/meta-ads); connects to live account data via Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP
+
 ### Articles & Guides
 
 - [The Ever-Changing AI Coding Agent Ecosystem](https://jeongil.dev/en/blog/trends/claude-code-agent-teams/) — Deep dive on the multi-agent landscape: Claude Code Agent Teams, community frameworks, and the ecosystem's evolution
