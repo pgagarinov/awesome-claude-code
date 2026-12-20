@@ -114,6 +114,7 @@ claude
 
 - [grep.app](https://grep.app/) — Code search engine across a million GitHub repositories — find implementations, examples, and patterns across open source
 - [git-delta](https://github.com/dandavison/delta) — Syntax-highlighting pager for git diffs (pre-installed in the [devcontainer example](examples/06-pixi-devcontainer))
+- [ReMynd](https://remyndai.com) — macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ### Articles & Guides
 
